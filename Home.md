@@ -4,5 +4,5 @@
 I am interested in computer science as I have always been intrigued by technology and how it works. After completing this course I want to progress to degree level at Manchester Metropolitan University.
 ## Unit 16 Object Oriented Programming
 1. [App01: Distance Converter]()   
-2. [App02: BMI Calculator]()   
+2. [App02: BMI Calculator](https://github.com/100164552-MatthewTopping/Unit16/wiki/App02---Body-Mass-Index-Calculator)   
 3. [App03: Student Marks](https://github.com/100164552-MatthewTopping/Unit16/wiki/App03---Student-Marks)   

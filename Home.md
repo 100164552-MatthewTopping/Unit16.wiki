@@ -5,4 +5,4 @@ I am interested in computer science as I have always been intrigued by technolog
 ## Unit 16 Object Oriented Programming
 1. [App01: Distance Converter]()   
 2. [App02: BMI Calculator]()   
-3. [App03: Student Marks]()   
+3. [App03: Student Marks](https://github.com/100164552-MatthewTopping/Unit16/wiki/App03---Student-Marks)   
